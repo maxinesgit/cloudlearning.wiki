@@ -4,7 +4,6 @@ Welcome to the cloudlearning wiki!
 Cloud Learning Journey Class #15 Day 1
 
 user12@kiddcorp.com
-SBUX1234!
 portal.azure.com
 
 Subscription Admin. tied to Sbux enterprise
